@@ -19,6 +19,11 @@ If Windows reports a missing Visual C++ runtime, install [Microsoft’s x64 redi
 - Move around and watch the signal strength. The clicks get faster as the signal gets stronger.
 - Use **Details** to give your device an alias for the session.
 
+  
+## How it works
+
+Windows receives BLE advertisements and reports their signal strength as RSSI in dBm. Hunt Mode displays the median of the latest seven valid readings, or fewer while it starts. After five seconds without a valid reading, the live reading clears, the chart leaves a gap, and the clicks stop.
+
 ## Limits
 
 - Some phones do not broadcast advertisements Windows can detect. Some devices appear without names.
