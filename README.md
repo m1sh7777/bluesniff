@@ -1,6 +1,6 @@
 # BlueSniff
 
-BlueSniff is a small Windows Bluetooth scanner and proximity finder inspired by old Linux terminals and Mr. Robot. It uses Bluetooth signal strength to help you find nearby devices.
+BlueSniff is a small Windows Bluetooth scanner and proximity finder which uses Bluetooth signal strength to help you find nearby devices.
 
 | Scanner | Hunt Mode |
 | --- | --- |
